@@ -1,0 +1,3 @@
+import Page,{Demo} from "@/components/Page";export const metadata={title:"Mitra"};
+const S=["Profil mitra","Lingkungan belajar","Latar belakang komunitas","Kegiatan belajar","Tantangan pendidikan","Potensi kolaborasi","Kontribusi yang diharapkan","Tindak lanjut berkelanjutan"];
+export default function P(){return<Page title="Sanggar Bimbingan Permai" lead="Mitra komunitas KKN Internasional Malaysia UMM 2027"><Demo/><div className="grid md:grid-cols-2 gap-x-10 gap-y-6 max-w-4xl">{S.map(s=><div key={s} className="border-t-2 border-gold pt-3"><h2 className="font-serif text-xl text-navy">{s}</h2><p className="mt-1 text-sm">Informasi belum diisi. Lengkapi setelah dikonfirmasi pihak sanggar.</p></div>)}</div></Page>}

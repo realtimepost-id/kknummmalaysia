@@ -1,0 +1,1 @@
+import Link from "next/link";export default function N(){return<div className="mx-auto max-w-xl px-5 py-24"><h1 className="font-serif text-4xl text-navy">Halaman tidak ditemukan</h1><p className="mt-3">Alamat yang Anda buka tidak tersedia. Kembali ke <Link className="underline text-ruby" href="/">beranda</Link>.</p></div>}

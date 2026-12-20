@@ -1,0 +1,3 @@
+import Page,{Demo} from "@/components/Page";import {team} from "@/lib/data";export const metadata={title:"Tim"};
+export default function P(){return<Page title="Tim kami" lead="Struktur peran contoh. Nama peserta belum diisi."><Demo/><div className="h-48 mb-10 bg-gradient-to-r from-navy/10 to-gold/20 flex items-center justify-center text-sm">Placeholder foto tim</div>
+<div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">{team.map(t=><div key={t.role} className="border-l-4 border-ruby pl-4"><h2 className="font-serif text-xl text-navy">{t.role}</h2><p className="text-sm text-navy/70">{t.division}</p><p className="mt-2">{t.name}</p><p className="text-sm">{t.university} · {t.study}</p><p className="text-sm mt-1">{t.bio}</p></div>)}</div></Page>}
